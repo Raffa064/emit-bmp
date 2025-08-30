@@ -1,0 +1,10 @@
+{
+  "watch": [
+    "."
+  ],
+  "ignore": [
+    "**/build/**"
+  ],
+  "ext": "cpp,hpp,sh,txt,c,h",
+  "exec": "./auto.sh"
+}
